@@ -1,0 +1,6 @@
+Policy Count = COUNTROWS(Policies)
+Average Charge = AVERAGE(Policies[charges])
+Total Charges = SUM(Policies[charges])
+Median Charge = MEDIAN(Policies[charges])
+Smoker Share = DIVIDE(CALCULATE([Policy Count], Policies[smoker] = "yes"), [Policy Count])
+Average BMI = AVERAGE(Policies[bmi])
