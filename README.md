@@ -1,10 +1,9 @@
 # MediBuddy | Capstone project
 
 ## Open in Power BI Desktop
-1. Extract the whole ZIP. Keep the .Report and .SemanticModel folders beside MediBuddy.pbip.
-2. Open MediBuddy.pbip in a recent Windows Power BI Desktop. Enable Power BI Project and enhanced report format preview features if required by your version.
-3. Select Home > Refresh to populate the embedded import tables. No original file path is required.
-4. File > Save as > Power BI Desktop file (.pbix) if your submission requires PBIX.
+1. Open MediBuddy.pbip in a recent Windows Power BI Desktop. Enable Power BI Project and enhanced report format preview features if required by your version.
+2. Select Home > Refresh to populate the embedded import tables. No original file path is required.
+3. File > Save as > Power BI Desktop file (.pbix) if your submission requires PBIX.
 
 This PBIP is generated from public Microsoft file-format documentation; Power BI Desktop is unavailable in this environment, so opening/rendering it has not been tested. If Desktop rejects the project, import the four CSV files using Get Data > Text/CSV, create the measures below and use the page plan.
 
